@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Leaderboard | Quiz App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">📝 QuizApp</div>
+    <ul>
+        <li onclick="goHome()">Home</li>
+        <li onclick="toggleTheme()">Theme</li>
+        <li onclick="logout()">Logout</li>
+    </ul>
+</nav>
+
+<!-- LEADERBOARD CARD -->
+<div class="leaderboard-container">
+    <h2>🏆 Leaderboard</h2>
+    <p class="leaderboard-subtext">
+        Top performers based on quiz score
+    </p>
+
+    <table class="leaderboard-table">
+        <thead>
+            <tr>
+                <th>Rank</th>
+                <th>Name</th>
+                <th>Score</th>
+            </tr>
+        </thead>
+        <tbody id="leaderboardBody">
+            <!-- populated by JS -->
+        </tbody>
+    </table>
+</div>
+
+<script src="js/leaderboard.js"></script>
+</body>
+</html>

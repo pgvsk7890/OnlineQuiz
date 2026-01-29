@@ -1,0 +1,289 @@
+/* ================= SMOOTH SCROLL ================= */
+html {
+    scroll-behavior: smooth;
+}
+
+/* ================= THEME VARIABLES ================= */
+:root {
+    --bg-color: #f4f6fb;
+    --card-bg: #ffffff;
+    --text-color: #1a202c;
+    --sub-text: #4a5568;
+    --primary: #667eea;
+    --nav-bg: #667eea;
+    --btn-text: #ffffff;
+}
+
+/* ================= DARK THEME ================= */
+body.dark {
+    --bg-color: #0f172a;
+    --card-bg: #1e293b;
+    --text-color: #f8fafc;
+    --sub-text: #cbd5f5;
+    --primary: #818cf8;
+    --nav-bg: #020617;
+    --btn-text: #ffffff;
+}
+
+/* ================= GLOBAL ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+    min-height: 100vh;
+}
+
+/* ================= BUTTON ================= */
+.btn {
+    background: var(--primary);
+    color: var(--btn-text);
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 15px;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* ================= QUIZ ACTION BUTTONS ================= */
+.btn-next {
+    background: green;
+    color: white;
+}
+
+.btn-next:hover {
+    background: green;
+}
+
+.btn-complete {
+    background: red;
+    color: white;
+}
+
+.btn-complete:hover {
+    background: red;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    background: black;
+    color: orangered;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    font-weight: bold;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo-img {
+    height: 32px;
+    width: auto;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar ul li {
+    cursor: pointer;
+}
+
+.navbar ul li a {
+    color: orangered;
+    text-decoration: none;
+}
+
+.navbar ul li a:hover {
+    opacity: 0.85;
+}
+
+/* ================= FORMS ================= */
+.container {
+    background: var(--card-bg);
+    width: 350px;
+    padding: 30px;
+    margin: 100px auto;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.container input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* ================= HOME ================= */
+.home-container {
+    background: var(--card-bg);
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.instructions {
+    margin: 20px 0;
+    color: var(--sub-text);
+    text-align: left;
+}
+
+#instructionsBox ul {
+    list-style: decimal;
+    padding-left: 20px;
+}
+
+#instructionsBox li {
+    margin-bottom: 8px;
+}
+
+/* ================= QUIZ ================= */
+.quiz-container {
+    background: var(--card-bg);
+    width: 500px;
+    margin: 100px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* TIMER */
+#timer {
+    color: #dc2626;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* ================= QUIZ OPTIONS (IMPORTANT) ================= */
+#options .btn {
+    background: white;                 /* DEFAULT WHITE */
+    color: var(--text-color);
+    border: 1px solid #ccc;
+    margin: 8px 0;
+}
+
+/* CLICKED OPTION (BLUE) */
+#options .btn.selected {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+/* DARK MODE OPTIONS */
+body.dark #options .btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #475569;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    background: var(--card-bg);
+    color: var(--sub-text);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 1px solid #ddd;
+}
+
+body.dark .footer {
+    border-top: 1px solid #334155;
+}
+
+/* ================= LEADERBOARD ================= */
+.leaderboard-container {
+    max-width: 700px;
+    margin: 50px auto;
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.leaderboard-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.leaderboard-table th,
+.leaderboard-table td {
+    padding: 14px;
+    text-align: center;
+}
+
+.leaderboard-table thead {
+    background: var(--primary);
+    color: white;
+}
+
+/* ================= RESULT ================= */
+.result-container {
+    text-align: center;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .container,
+    .home-container,
+    .quiz-container,
+    .leaderboard-container {
+        width: 90%;
+        margin: 30px auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .btn {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
+/* ===== QUIZ HEADER ROW ===== */
+.quiz-header {
+    display: flex;
+    justify-content: space-between; /* question left, timer right */
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+#qno {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#timer {
+    font-weight: bold;
+    color: #dc2626; /* red */
+    white-space: nowrap;
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home | Quiz App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">
+    <img src="/logo.png" alt="Logo" class="logo-img">
+    <span>OnlineQuizApp</span>
+    </div>
+
+    <ul>
+        <li><a href="#help">Help</a></li>
+        <li onclick="goLeaderboard()">Leaderboard</li>
+        <li onclick="toggleTheme()">Theme</li>
+        <li onclick="logout()">Logout</li>
+    </ul>
+</nav>
+
+
+<!-- MAIN CONTENT -->
+<div class="home-container">
+    <h2>Welcome, <span id="username"></span> 👋</h2>
+    <p><strong>Email:</strong> <span id="useremail"></span></p>
+
+    <p id="quizStatus" style="margin-top:10px;font-weight:bold;"></p>
+    <p id="scoreBox" style="margin-top:5px;"></p>
+
+    <!-- INSTRUCTIONS (HIDDEN AFTER QUIZ COMPLETION) -->
+    <div class="instructions" id="instructionsBox">
+        <h3 style="color: red;">📌 Test Instructions</h3><br>
+        <ul>
+            <li>Total questions: 30</li>
+            <li>Each question carries 1 mark</li>
+            <li>Time per question: 20 seconds</li>
+            <li>No negative marking</li>
+            <li><b>Tab switching is strictly prohibited.</b></li>
+            <li><b>If you switch tabs even once, the test will be auto-submitted.</b></li>
+            <li>Quiz can be attempted only once</li>
+        </ul>
+    </div>
+
+    <button class="btn" id="startBtn" onclick="startQuiz()">Start Quiz</button>
+</div>
+
+<!-- HELP SECTION -->
+<footer class="footer" id="help">
+    <h4>📞 Help & Support</h4>
+    <p>Email: <a href="mailto:support@quizapp.com">support@quizapp.com</a></p>
+    <p>Phone: +91 98765 43210</p>
+    <p>Working Hours: 9:00 AM – 6:00 PM (Mon–Fri)</p>
+</footer>
+
+<script src="js/home.js"></script>
+</body>
+</html>
